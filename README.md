@@ -1,8 +1,5 @@
 # Smart Agriculture Decision Support System
 
-**Course:** Artificial Intelligence (OEL - CLO2)  
-**Institution:** Bahria University, Islamabad Campus  
-**Department:** Software Engineering  
 
 A multi-model AI pipeline integrating Decision Tree Classification, KMeans Clustering, and Linear Regression into a single Tkinter desktop application for precision agriculture decision support.
 
